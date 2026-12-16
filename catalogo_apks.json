@@ -196,8 +196,8 @@
       "apkUrl": "https://github.com/NIDEM24/TVBOX-APPS/releases/download/V1.0/XuperGold.apk"
     },
     {
-      "id": "wiwy",
-      "nombre": "Wiwy",
+      "id": "TeleLatino",
+      "nombre": "TeleLatino",
       "paquete": "",
       "version": "1.2",
       "versionCode": 1,
@@ -205,8 +205,8 @@
       "categoria": "TV, películas, series, kids y anime",
       "peso": "35 MB",
       "descripcion": "Versión estable y ligera para TV Box.",
-      "icono": "https://github.com/NIDEM24/TVBOX-APPS/releases/download/V1.0/WiwyXuper.jpg",
-      "apkUrl": "https://github.com/NIDEM24/TVBOX-APPS/releases/download/V1.0/WiwyXuper.apk"
+      "icono": "https://github.com/NIDEM24/TVBOX-APPS/releases/download/V1.0/TeleLatino.jpg",
+      "apkUrl": "https://github.com/NIDEM24/TVBOX-APPS/releases/download/V1.0/TeleLantino.apk"
     }
   ]
 }
